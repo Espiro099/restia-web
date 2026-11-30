@@ -21,8 +21,6 @@ export const MODULES = [
     description: 'Ventas por día, métodos de pago y ocupación por hora.' },
   { key: 'reservaciones', title: 'Reservaciones', permission: 'reservations.read', nav: 'main',
     description: 'Política de reservaciones y agenda.' },
-  { key: 'clientes', title: 'Clientes', permission: 'customers.read', nav: 'main',
-    description: 'Clientes registrados y su historial.' },
   { key: 'caja', title: 'Caja y cobros', permission: 'cash.read', nav: 'main',
     description: 'Cajas, turnos, movimientos y cortes.' },
   { key: 'configuracion', title: 'Configuración', permission: null, nav: 'main',
@@ -43,6 +41,8 @@ export const MODULES = [
 // El panel es para administración y gerencia. Meseros y cocina tienen permisos de lectura de menú, mesas,
 // clientes o facturación porque la app los necesita, pero su trabajo se hace en la app Android.
 // Esto solo decide qué se muestra: la API sigue aplicando los permisos en cada petición.
+// Clientes está oculto del panel por ahora: los clientes se registran y consultan desde la app al reservar.
+// La pantalla (views/CustomersView.vue) sigue en el código; para mostrarla, se vuelve a agregar aquí y en BUILT.
 export const PANEL_ROLES = ['ADMIN', 'MANAGER']
 
 export const ROLE_NAMES = { ADMIN: 'Administrador', MANAGER: 'Gerente', WAITER: 'Mesero', KITCHEN: 'Cocina' }
