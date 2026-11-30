@@ -26,7 +26,7 @@ beforeEach(() => {
 describe('menú del Figma', () => {
   it('el principal va en el orden del Figma y Configuración reúne los ajustes', () => {
     expect(modulesIn('main', () => true).map((m) => m.title)).toEqual([
-      'Ventas', 'Comandas', 'Menú', 'Inventario', 'Personal', 'Salón', 'Reportes', 'Reservaciones', 'Clientes', 'Caja y cobros', 'Configuración',
+      'Ventas', 'Comandas', 'Menú', 'Inventario', 'Personal', 'Salón', 'Reportes', 'Reservaciones', 'Caja y cobros', 'Configuración',
     ])
     expect(modulesIn('config', () => true).map((m) => m.key)).toEqual(['sucursal', 'dispositivos', 'impresion', 'avisos', 'auditoria'])
   })

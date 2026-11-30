@@ -14,7 +14,6 @@ const BUILT = {
   impresion: () => import('./views/PrintingView.vue'),
   reportes: () => import('./views/ReportsView.vue'),
   caja: () => import('./views/CashView.vue'),
-  clientes: () => import('./views/CustomersView.vue'),
   reservaciones: () => import('./views/ReservationsView.vue'),
   dispositivos: () => import('./views/DevicesView.vue'),
   auditoria: () => import('./views/AuditView.vue'),
