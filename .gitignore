@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Evidencia de Playwright (videos, trazas y reportes)
+resultados-e2e/
